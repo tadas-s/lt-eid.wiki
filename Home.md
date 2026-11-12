@@ -1,6 +1,6 @@
 # Instaliacija
 
-- [Fedora Linux](Fedora Linux) vartotojams
+- [[Fedora Linux]] vartotojams
 
 # Vartotojo Gidas
 
