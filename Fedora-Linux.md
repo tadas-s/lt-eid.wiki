@@ -22,15 +22,3 @@
 
 3. Atsijunkite ("Log out") iš savo vartotojo paskyros ir prisijunkite atgal.
 
-# Darbo su nauja ATK pradžia
-
-1. Įsidėmėkite kortelės prieigos kodą ("CAN" arba "card access number"). Prieigos kodas yra 6 skaitmenys kortelės averso dešniajame apatiniame kampe:
-   
-   <img width="33%" src="https://github.com/user-attachments/assets/f97857e9-4198-47fe-84b5-649ff802e9fc" />
-
-2. Įdėjus kortelę į skaitytuvą pasirodys kortelės prieigos kodo įvedimo langelis:
-
-   <img width="33%" src="https://github.com/user-attachments/assets/4ed19b50-2ed8-46b1-8ed0-1066fd62e1ef" />
-
-3. Įveskite kortelės prieigos kodą, spauskite "Continue". Teisingai įvestas kodas bus išsaugotas ir panaudotas kitų sesijų metu.
-
