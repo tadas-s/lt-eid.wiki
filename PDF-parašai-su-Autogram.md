@@ -33,5 +33,5 @@ pripažįstamas ir viešas/nemokamas laiko žymų serveris.
 
 RRT laiko žymų tiekėjų sąrašas: https://rrt.lt/veiklos-sritys/skaitmenine-erdve/patikimumo-uztikrinimo-paslaugos/laiko-zymos
 
-[1]: https://github.com/slovensko-digital/autogram
+[1]: https://docs.autogram.slovensko.digital/en/
 [2]: https://www.gosign.lt/lt/tikrinimas
