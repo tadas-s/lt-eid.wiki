@@ -8,7 +8,7 @@ praktiškai bet kokiomis PKCS11 suderinamomis kortelėmis.
 
 _Settings_ -> _Signing_ -> _Adding timestamps_ pažymėkite _Yes_:
 
-<img width="50%" src="https://github.com/user-attachments/assets/423903d2-4086-4d7b-b039-fd86b078df46" />
+<img width="50%" src="https://github.com/user-attachments/assets/03142a50-251d-488f-852d-90c79aedad07" />
 
 _Settings_ -> _Signature Validation_ pažymėkite _Lithuania_:
 
