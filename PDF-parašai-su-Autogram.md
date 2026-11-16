@@ -6,6 +6,10 @@ praktiškai bet kokiomis PKCS11 suderinamomis kortelėmis.
 
 # Pasiruošimas darbui su lt-eid
 
+_Settings_ -> _Signing_ -> _Adding timestamps_ pažymėkite _Yes_:
+
+<img width="50%" src="https://github.com/user-attachments/assets/423903d2-4086-4d7b-b039-fd86b078df46" />
+
 _Settings_ -> _Signature Validation_ pažymėkite _Lithuania_:
 
 <img width="50%" src="https://github.com/user-attachments/assets/00d59317-823f-405e-b979-daf902010f71" />
@@ -22,16 +26,9 @@ Pasirašymo metu pasirinkite _Custom driver for PKCS11 Token, slot 2_:
 
 <img width="50%" src="https://github.com/user-attachments/assets/9b9e68ba-2f40-46ed-8398-1bf39ab9791d" />
 
-[GoSign][2] ir panašios parašo tikrinimo svetainės dokumentą atpažįsta kaip pasirašytą, bet be laiko žymos:
+[GoSign][2] ir panašios parašo tikrinimo svetainės dokumentą atpažįsta kaip pasirašytą:
 
-<img width="50%" src="https://github.com/user-attachments/assets/83f7ad94-8b12-4b5f-aeb0-f182c76417b8" />
-
-# Laiko Žymos
-
-Autogram gali "uždėti" laiko žymas, tačiau šiuo metu nežinau ar egzistuoja bent vienas Lietuvoje 
-pripažįstamas ir viešas/nemokamas laiko žymų serveris. 
-
-RRT laiko žymų tiekėjų sąrašas: https://rrt.lt/veiklos-sritys/skaitmenine-erdve/patikimumo-uztikrinimo-paslaugos/laiko-zymos
+<img width="50%" src="https://github.com/user-attachments/assets/e005f6c0-7c85-4107-aa64-ef16edc364bd" />
 
 [1]: https://docs.autogram.slovensko.digital/en/
 [2]: https://www.gosign.lt/lt/tikrinimas
