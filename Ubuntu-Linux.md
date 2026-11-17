@@ -1,0 +1,23 @@
+# Reikalavimai Sistemai
+
+- Jei naudojate Firefox naršyklę - ji turi būti instaliuota kaip "deb" paketas. Įprastai Ubuntu sistemoje Firefox yra 
+  instaliuojamas kaip "snap" paketas. Gidas kaip instaliuoti Firefox iš oficialios Mozilla repozitorijos - 
+  https://support.mozilla.org/en-US/kb/install-firefox-linux
+
+  Firefox instaliuotas kaip "snap" paketas "nemato" `p11-kit` posistemės reikalingos kortelės panaudojimui.
+
+- Jei naudojate Google Chrome - turi būti instaliuota iš oficialaus Google RPM paketo (https://www.google.com/chrome/).
+
+# Instaliacija
+
+1. Parsisiųskite paketą iš "Releases" skilties: https://github.com/tadas-s/lt-eid/releases
+   
+   Paketo pavadinimas: ` lt-eid_<versija>.ubuntu<distribucija>_amd64.deb `
+
+   Kur versija, pvz - `0.1.1`
+
+   Distribucija - `24.04`, `26.04` ir t.t..
+
+2. Atidarykitę ir instaliuokite paketą su savo sistemos "package manager".
+
+3. Atsijunkite ("Log out") iš savo vartotojo paskyros ir prisijunkite atgal.
