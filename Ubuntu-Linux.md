@@ -21,3 +21,13 @@
 2. Atidarykitę ir instaliuokite paketą su savo sistemos "package manager".
 
 3. Atsijunkite ("Log out") iš savo vartotojo paskyros ir prisijunkite atgal.
+
+4. Firefox naršyklėje **Settings** -> **Privacy and security** -> **Connection and software security** -> 
+   **Advanced Settings** -> **Managed Security Devices** spauskite "Load" pridėti naują PKCS#11 modulį 
+   su vardu `p11-kit` ir filename `/usr/lib/x86_64-linux-gnu/p11-kit-proxy.so`
+
+   <img width="70%" src="https://github.com/user-attachments/assets/a833c096-9418-4f95-a660-84841646a441" />
+
+   Su kortele USB skaitytuve, turėtumėt matyti kažką panašaus į:
+
+   <img width="70%" src="https://github.com/user-attachments/assets/00801b2b-4095-47a8-b211-e43d43c28dc6" />
