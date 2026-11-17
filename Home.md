@@ -5,7 +5,8 @@
 # Vartotojo Gidas
 
 - [[Vartotojo Gidas]]
-- [[epaslaugos.lt Prisijungimas]]
+- [[Firefox naršyklė ir epaslaugos.lt prisijungimas]]
+- [[Google Chrome naršyklė ir epaslaugos.lt prisijungimas]]
 - [[PDF parašai su Autogram]]
 - [[Klausimai / Atsakymai]]
 - ...
