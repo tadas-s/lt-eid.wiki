@@ -2,6 +2,7 @@
 
 - [[Fedora Linux]] vartotojams
 - [[Ubuntu Linux]] vartotojams
+- [[Kitos distribucijos / OS]]
 
 # Vartotojo Gidas
 
