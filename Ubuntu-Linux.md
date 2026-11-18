@@ -33,3 +33,21 @@ su vardu `p11-kit` ir filename `/usr/lib/x86_64-linux-gnu/p11-kit-proxy.so`
 Su kortele USB skaitytuve, turėtumėt matyti kažką panašaus į:
 
 <img width="70%" src="https://github.com/user-attachments/assets/00801b2b-4095-47a8-b211-e43d43c28dc6" />
+
+# Google Chrome naršyklė
+
+1. Uždarykite naršyklę.
+
+2. Terminale įvykdykite šias komandas:
+   ```
+   mkdir -p ~/.pki/nssdb
+   certutil -d sql:$HOME/.pki/nssdb -N --empty-password
+   modutil -dbdir sql:$HOME/.pki/nssdb -add "p11-kit" -libfile /usr/lib/x86_64-linux-gnu/p11-kit-proxy.so
+   ```
+3. Paleiskite Google Chrome ir į adreso laukelį nukopijuokite:
+   ```
+   chrome://certificate-manager/clientcerts/platformclientcerts
+   ```
+   Jei USB skaitytuve yra ATK kortelė, turėtumėte matyti sertifikatą su savo vardu:
+  
+   <img width="70%" src="https://github.com/user-attachments/assets/426f24cb-ceab-4560-ad30-fba81a7c1ca7" />
