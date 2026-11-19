@@ -1,0 +1,1 @@
+Debian Stable - toks pats procesas kaip ir [[Ubuntu Linux]].
