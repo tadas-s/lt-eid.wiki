@@ -1,7 +1,8 @@
 # Instaliacija
 
-- [[Fedora Linux]] vartotojams
-- [[Ubuntu Linux]] vartotojams
+- [[Fedora Linux]]
+- [[Ubuntu Linux]]
+- [[Debian Linux]]
 - [[Kitos distribucijos / OS]]
 
 # Vartotojo Gidas
