@@ -3,6 +3,7 @@
 - [[Fedora Linux]]
 - [[Ubuntu Linux]]
 - [[Debian Linux]]
+- [[Arch Linux]]
 - [[Kitos distribucijos / OS]]
 
 # Vartotojo Gidas
