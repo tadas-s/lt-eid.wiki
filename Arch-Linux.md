@@ -35,4 +35,23 @@ Su kortele USB skaitytuve, turėtumėt matyti kažką panašaus į:
 
 <img width="70%" src="https://github.com/user-attachments/assets/22602804-cfda-4014-8429-8083e49f4fc5" />
 
+# Chromium naršyklė
+
+Dėmesio: veikia tik su `pacman` instaliuota naršykle.
+
+1. Uždarykite naršyklę.
+
+2. Terminale įvykdykite šias komandas:
+   ```
+   mkdir -p ~/.pki/nssdb
+   certutil -d sql:$HOME/.pki/nssdb -N --empty-password
+   modutil -dbdir sql:$HOME/.pki/nssdb -add "p11-kit" -libfile /usr/lib64/p11-kit-proxy.so
+   ```
+3. Paleiskite Google Chrome ir į adreso laukelį nukopijuokite:
+   ```
+   chrome://certificate-manager/clientcerts/platformclientcerts
+   ```
+   Jei USB skaitytuve yra ATK kortelė, turėtumėte matyti sertifikatą su savo vardu:
+
+   <img width="70%" src="https://github.com/user-attachments/assets/430e3299-93d7-4f42-b3ec-cd3734c5017e" />
 
